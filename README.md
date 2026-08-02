@@ -1,10 +1,6 @@
-<h1 align="center">Hi 👋, I'm Priyadarshani Dash</h1>
+# Hi 👋, I'm Priyadarshani Dash
 
-<h3 align="center">📊 Aspiring Data Analyst | Python Developer | Power BI Enthusiast</h3>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=F7C52B&center=true&vCenter=true&width=700&lines=MCA+Student;Aspiring+Data+Analyst;Python+Developer;Power+BI+Learner;Turning+Data+Into+Insights" />
-</p>
+### 📊 Aspiring Data Analyst | Python Developer | Power BI Enthusiast
 
 ---
 
@@ -16,76 +12,96 @@
 
 🐍 Learning Python, SQL and Machine Learning
 
-📈 Building Data Analysis & Java Projects
+📈 Building Data Analysis, Machine Learning & Java Projects
 
 🌱 Always learning new technologies
 
-📫 Email: dash60988@gmail.com
+📫 Email: [dash60988@gmail.com](mailto:dash60988@gmail.com)
 
 ---
 
 ## 🚀 Tech Stack
 
-<p align="center">
+### 📊 Data Analytics & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,vscode"/>
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* SQL
+* Power BI
+* Excel
+* Machine Learning
 
-</p>
+### 💻 Programming & Development
 
-### 📊 Data Analytics Tools
-
-- Power BI
-- Excel
-- SQL
-- Python
-- Pandas
-- NumPy
-- Matplotlib
+* Java
+* HTML
+* CSS
+* JavaScript
+* Jupyter Notebook
 
 ---
 
 ## 💼 Featured Projects
 
-🏢 Office Attendance Management System
+### 🏢 Office Attendance Management System
 
-🛡 Hate Speech Detection using Python
+Java Swing-based application for managing employee attendance records, reports, and administration.
 
-☕ Java Basics
+### 🛡️ Hate Speech Detection using Python
 
-📚 DSA in Java
+NLP and Machine Learning project that preprocesses text and classifies content as hate speech or non-hate speech.
 
-💻 Code Every Day
+### 💳 Credit Risk EDA
+
+Exploratory Data Analysis of credit application data to identify patterns related to customer demographics, income, credit amount, employment, loan applications, and repayment difficulties.
+
+### ❤️ Heart Failure Mortality Prediction
+
+Machine Learning project focused on predicting mortality risk among heart failure patients using clinical and demographic data.
+
+### 📚 DSA in Java
+
+Implementation and practice of fundamental Data Structures and Algorithms using Java.
+
+### ☕ Java Basics
+
+Collection of Java programs covering fundamental programming concepts and problem-solving.
+
+### 💻 Code Every Day
+
+Regular practice of coding problems to strengthen programming and problem-solving skills.
 
 ---
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=PriyaDash10&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=PriyaDash10&layout=compact&theme=tokyonight)
-
-![](https://streak-stats.demolab.com?user=PriyaDash10&theme=tokyonight)
+![Priyadarshani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PriyaDash10\&show_icons=true\&theme=default)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=PriyaDash10&theme=algolia&no-frame=true)
+[![trophy](https://github-profile-trophy.vercel.app/?username=PriyaDash10\&theme=flat)](https://github.com/PriyaDash10)
 
 ---
 
 ## 📈 Contribution Graph
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10&theme=tokyo-night)
+[![Priyadarshani's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10\&theme=github)](https://github.com/PriyaDash10)
 
 ---
 
 ## 🌐 Connect With Me
 
-📧 Email: dash60988@gmail.com
+📧 Email: [dash60988@gmail.com](mailto:dash60988@gmail.com)
 
-💼 LinkedIn: Add Your LinkedIn Profile Here
+💼 LinkedIn: [Priyadarshani Dash](https://www.linkedin.com/in/priyadarshani-dash-413485331/)
+
+🔗 GitHub: [PriyaDash10](https://github.com/PriyaDash10)
 
 ---
 
-<h3 align="center">✨ "Turning Data into Insights and Ideas into Reality." ✨</h3>
+### ✨ "Turning Data into Insights and Ideas into Reality." ✨
