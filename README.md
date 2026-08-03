@@ -1,8 +1,8 @@
 # Hi 👋, I'm Priyadarshani Dash
 
-## 🎓 MCA Student | Data Analyst | Java Developer
+## 🎓 MCA Student | Aspiring Data Analyst | Java Developer
 
-💡 Passionate about solving real-world problems through **Data Analytics, Java Development, and Machine Learning**.
+💡 Passionate about Data Analytics, Java Development, Machine Learning, and solving real-world problems through technology.
 
 ---
 
@@ -11,17 +11,17 @@
 - 🎓 MCA Student
 - 📊 Aspiring Data Analyst
 - 💻 Java & Python Developer
-- 📈 Learning Machine Learning and Business Intelligence
-- 🌱 Exploring Data Visualization with Power BI
-- 🚀 Consistently improving problem-solving skills through DSA and coding practice
+- 📈 Power BI & SQL Enthusiast
+- 🌱 Currently learning Machine Learning and Data Analytics
+- 🚀 Regularly solving coding problems to improve DSA and programming skills
 
-📫 **Email:** dash60988@gmail.com
+📧 **Email:** dash60988@gmail.com
 
 ---
 
 # 🚀 Tech Stack
 
-### 💻 Programming Languages
+### Programming Languages
 - Java
 - Python
 - SQL
@@ -29,15 +29,16 @@
 - CSS
 - JavaScript
 
-### 📊 Data Analytics
+### Data Analytics & Machine Learning
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Excel
 - Power BI
+- Excel
+- Machine Learning
 
-### 🛠 Tools
+### Tools
 - Git
 - GitHub
 - Jupyter Notebook
@@ -45,70 +46,90 @@
 
 ---
 
-# 📂 Featured Projects
+# 📂 My Repositories
 
-## 💳 Credit Risk EDA
-- Exploratory Data Analysis using Python
-- Data Cleaning & Visualization
-- Customer Demographics Analysis
-- Loan & Credit Risk Analysis
+## 💳 Credit-EDA
+Exploratory Data Analysis of credit risk data using Python. Includes data cleaning, preprocessing, visualization, and customer behavior analysis.
 
-**Tech:** Python, Pandas, NumPy, Matplotlib
+**Tech:** Python, Pandas, NumPy, Matplotlib, Jupyter Notebook
 
 ---
 
-## 🏢 Office Attendance Management System
-Desktop application for managing employee attendance and reports.
+## 👩‍💻 PriyaDash10
+My personal GitHub profile repository containing my profile README and portfolio information.
+
+**Tech:** Markdown, GitHub
+
+---
+
+## 💻 LeetCode
+Solutions to LeetCode programming problems to strengthen problem-solving and algorithmic thinking.
+
+**Tech:** Java
+
+---
+
+## ☕ Java-Basics
+Collection of Java programs covering variables, loops, arrays, functions, OOP concepts, exception handling, and more.
+
+**Tech:** Java
+
+---
+
+## 💯 CodeEveryDay
+Daily Java programming practice repository with beginner to advanced coding problems.
+
+**Tech:** Java
+
+---
+
+## 📚 DSA_IN_JAVA
+Implementation of Data Structures and Algorithms including Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Searching, and Sorting.
+
+**Tech:** Java
+
+---
+
+## 🏢 Office-Attendance-Management-System
+Java Swing (WindowBuilder) based desktop application for managing employee attendance, reports, and administration.
 
 **Tech:** Java, Swing, WindowBuilder
 
 ---
 
-## 🛡 Hate Speech Detection
-Machine Learning project for detecting hate speech using NLP techniques.
+## 🛡 Hate-Speech-Detection-using-Python
+Machine Learning and NLP project for detecting hate speech using TF-IDF and classification algorithms.
 
-**Tech:** Python, Scikit-Learn, NLP, TF-IDF
-
----
-
-## 📚 DSA in Java
-Implementation of fundamental Data Structures and Algorithms using Java.
+**Tech:** Python, NLP, Scikit-Learn, Pandas
 
 ---
 
-## ☕ Java Basics
-Java programs covering OOP, loops, arrays, methods, collections, and problem solving.
-
----
-
-## 💻 CodeEveryDay
-Daily Java coding practice repository to improve programming skills.
-
----
-
-# 📈 Currently Learning
+# 📚 Currently Learning
 
 - Machine Learning
+- Power BI Dashboard Development
 - Advanced SQL
-- Power BI Dashboards
 - Data Visualization
-- Data Analytics
+- Python for Data Science
 
 ---
 
 # 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=PriyaDash10&show_icons=true&theme=tokyonight" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriyaDash10&layout=compact&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=PriyaDash10&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriyaDash10&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
-# 🏆 GitHub Streak
+# 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=PriyaDash10&theme=tokyonight"/>
+  <img src="https://streak-stats.demolab.com?user=PriyaDash10&theme=tokyonight" />
 </p>
 
 ---
@@ -116,7 +137,7 @@ Daily Java coding practice repository to improve programming skills.
 # 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=PriyaDash10&theme=algolia&margin-w=10"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=PriyaDash10&theme=algolia&margin-w=15" />
 </p>
 
 ---
@@ -124,7 +145,7 @@ Daily Java coding practice repository to improve programming skills.
 # 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10&theme=tokyo-night"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10&theme=tokyo-night" />
 </p>
 
 ---
@@ -139,6 +160,6 @@ Daily Java coding practice repository to improve programming skills.
 
 ---
 
-## 💬 Quote
+## 💡 Quote
 
-> **"Turning data into meaningful insights through analysis, code, and continuous learning."** 🚀
+> **"Turning data into insights, solving problems with code, and learning something new every day." 🚀**
