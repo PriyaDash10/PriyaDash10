@@ -1,107 +1,144 @@
 # Hi 👋, I'm Priyadarshani Dash
 
-### 📊 Aspiring Data Analyst | Python Developer | Power BI Enthusiast
+## 🎓 MCA Student | Data Analyst | Java Developer
+
+💡 Passionate about solving real-world problems through **Data Analytics, Java Development, and Machine Learning**.
 
 ---
 
 ## 👩‍💻 About Me
 
-🎓 MCA Student
+- 🎓 MCA Student
+- 📊 Aspiring Data Analyst
+- 💻 Java & Python Developer
+- 📈 Learning Machine Learning and Business Intelligence
+- 🌱 Exploring Data Visualization with Power BI
+- 🚀 Consistently improving problem-solving skills through DSA and coding practice
 
-📊 Passionate about Data Analytics & Business Intelligence
-
-🐍 Learning Python, SQL and Machine Learning
-
-📈 Building Data Analysis, Machine Learning & Java Projects
-
-🌱 Always learning new technologies
-
-📫 Email: [dash60988@gmail.com](mailto:dash60988@gmail.com)
+📫 **Email:** dash60988@gmail.com
 
 ---
 
-## 🚀 Tech Stack
+# 🚀 Tech Stack
 
-### 📊 Data Analytics & Machine Learning
+### 💻 Programming Languages
+- Java
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* SQL
-* Power BI
-* Excel
-* Machine Learning
+### 📊 Data Analytics
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Excel
+- Power BI
 
-### 💻 Programming & Development
-
-* Java
-* HTML
-* CSS
-* JavaScript
-* Jupyter Notebook
-
----
-
-## 💼 Featured Projects
-
-### 🏢 Office Attendance Management System
-
-Java Swing-based application for managing employee attendance records, reports, and administration.
-
-### 🛡️ Hate Speech Detection using Python
-
-NLP and Machine Learning project that preprocesses text and classifies content as hate speech or non-hate speech.
-
-### 💳 Credit Risk EDA
-
-Exploratory Data Analysis of credit application data to identify patterns related to customer demographics, income, credit amount, employment, loan applications, and repayment difficulties.
-
-### ❤️ Heart Failure Mortality Prediction
-
-Machine Learning project focused on predicting mortality risk among heart failure patients using clinical and demographic data.
-
-### 📚 DSA in Java
-
-Implementation and practice of fundamental Data Structures and Algorithms using Java.
-
-### ☕ Java Basics
-
-Collection of Java programs covering fundamental programming concepts and problem-solving.
-
-### 💻 Code Every Day
-
-Regular practice of coding problems to strengthen programming and problem-solving skills.
+### 🛠 Tools
+- Git
+- GitHub
+- Jupyter Notebook
+- VS Code
 
 ---
 
-## 📊 GitHub Stats
+# 📂 Featured Projects
 
-![Priyadarshani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PriyaDash10\&show_icons=true\&theme=default)
+## 💳 Credit Risk EDA
+- Exploratory Data Analysis using Python
+- Data Cleaning & Visualization
+- Customer Demographics Analysis
+- Loan & Credit Risk Analysis
 
----
-
-## 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=PriyaDash10\&theme=flat)](https://github.com/PriyaDash10)
-
----
-
-## 📈 Contribution Graph
-
-[![Priyadarshani's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10\&theme=github)](https://github.com/PriyaDash10)
+**Tech:** Python, Pandas, NumPy, Matplotlib
 
 ---
 
-## 🌐 Connect With Me
+## 🏢 Office Attendance Management System
+Desktop application for managing employee attendance and reports.
 
-📧 Email: [dash60988@gmail.com](mailto:dash60988@gmail.com)
-
-💼 LinkedIn: [Priyadarshani Dash](https://www.linkedin.com/in/priyadarshani-dash-413485331/)
-
-🔗 GitHub: [PriyaDash10](https://github.com/PriyaDash10)
+**Tech:** Java, Swing, WindowBuilder
 
 ---
 
-### ✨ "Turning Data into Insights and Ideas into Reality." ✨
+## 🛡 Hate Speech Detection
+Machine Learning project for detecting hate speech using NLP techniques.
+
+**Tech:** Python, Scikit-Learn, NLP, TF-IDF
+
+---
+
+## 📚 DSA in Java
+Implementation of fundamental Data Structures and Algorithms using Java.
+
+---
+
+## ☕ Java Basics
+Java programs covering OOP, loops, arrays, methods, collections, and problem solving.
+
+---
+
+## 💻 CodeEveryDay
+Daily Java coding practice repository to improve programming skills.
+
+---
+
+# 📈 Currently Learning
+
+- Machine Learning
+- Advanced SQL
+- Power BI Dashboards
+- Data Visualization
+- Data Analytics
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=PriyaDash10&show_icons=true&theme=tokyonight" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriyaDash10&layout=compact&theme=tokyonight" height="170"/>
+</p>
+
+---
+
+# 🏆 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=PriyaDash10&theme=tokyonight"/>
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=PriyaDash10&theme=algolia&margin-w=10"/>
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10&theme=tokyo-night"/>
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+📧 **Email:** dash60988@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/priyadarshani-dash-413485331/
+
+🐙 **GitHub:** https://github.com/PriyaDash10
+
+---
+
+## 💬 Quote
+
+> **"Turning data into meaningful insights through analysis, code, and continuous learning."** 🚀
