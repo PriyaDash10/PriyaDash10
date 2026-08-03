@@ -1,8 +1,12 @@
-# Hi 👋, I'm Priyadarshani Dash
+<h1 align="center">Hi 👋, I'm Priyadarshani Dash</h1>
 
-## 🎓 MCA Student | Aspiring Data Analyst | Java Developer
+<h3 align="center">
+🚀 MCA Student | Aspiring Data Analyst | Java Developer | Machine Learning Enthusiast
+</h3>
 
-💡 Passionate about Data Analytics, Java Development, Machine Learning, and solving real-world problems through technology.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=25&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Aspiring+Data+Analyst;Java+Developer;Machine+Learning+Enthusiast;Power+BI+Learner;Always+Learning+New+Technologies" />
+</p>
 
 ---
 
@@ -11,155 +15,143 @@
 - 🎓 MCA Student
 - 📊 Aspiring Data Analyst
 - 💻 Java & Python Developer
-- 📈 Power BI & SQL Enthusiast
-- 🌱 Currently learning Machine Learning and Data Analytics
-- 🚀 Regularly solving coding problems to improve DSA and programming skills
-
-📧 **Email:** dash60988@gmail.com
+- 📈 Passionate about Power BI, SQL & Data Visualization
+- 🌱 Currently Learning Machine Learning & Advanced Data Analytics
+- 🚀 Building Real-World Projects and Solving DSA Problems
+- 📫 Email: **dash60988@gmail.com**
 
 ---
 
-# 🚀 Tech Stack
+## 🛠 Tech Stack
 
-### Programming Languages
-- Java
-- Python
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,js,git,github,vscode"/>
+
+</p>
+
+### 📊 Data Analytics
+
+- Power BI
+- Excel
 - SQL
-- HTML
-- CSS
-- JavaScript
-
-### Data Analytics & Machine Learning
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Power BI
-- Excel
 - Machine Learning
 
-### Tools
-- Git
-- GitHub
-- Jupyter Notebook
-- VS Code
+---
+
+## 🚀 Featured Projects
+
+### 💳 Credit-EDA
+Exploratory Data Analysis of Credit Risk Data using Python. Includes data cleaning, preprocessing, visualization, and customer behavior analysis.
+
+**Tech:** Python • Pandas • NumPy • Matplotlib
 
 ---
 
-# 📂 My Repositories
-
-## 💳 Credit-EDA
-Exploratory Data Analysis of credit risk data using Python. Includes data cleaning, preprocessing, visualization, and customer behavior analysis.
-
-**Tech:** Python, Pandas, NumPy, Matplotlib, Jupyter Notebook
-
----
-
-## 👩‍💻 PriyaDash10
-My personal GitHub profile repository containing my profile README and portfolio information.
-
-**Tech:** Markdown, GitHub
-
----
-
-## 💻 LeetCode
-Solutions to LeetCode programming problems to strengthen problem-solving and algorithmic thinking.
-
-**Tech:** Java
-
----
-
-## ☕ Java-Basics
-Collection of Java programs covering variables, loops, arrays, functions, OOP concepts, exception handling, and more.
-
-**Tech:** Java
-
----
-
-## 💯 CodeEveryDay
-Daily Java programming practice repository with beginner to advanced coding problems.
-
-**Tech:** Java
-
----
-
-## 📚 DSA_IN_JAVA
-Implementation of Data Structures and Algorithms including Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Searching, and Sorting.
-
-**Tech:** Java
-
----
-
-## 🏢 Office-Attendance-Management-System
-Java Swing (WindowBuilder) based desktop application for managing employee attendance, reports, and administration.
-
-**Tech:** Java, Swing, WindowBuilder
-
----
-
-## 🛡 Hate-Speech-Detection-using-Python
+### 🛡 Hate-Speech-Detection-using-Python
 Machine Learning and NLP project for detecting hate speech using TF-IDF and classification algorithms.
 
-**Tech:** Python, NLP, Scikit-Learn, Pandas
+**Tech:** Python • NLP • Scikit-Learn • Pandas
 
 ---
 
-# 📚 Currently Learning
+### 🏢 Office-Attendance-Management-System
+Desktop application built using Java Swing and WindowBuilder for managing employee attendance and reports.
 
-- Machine Learning
-- Power BI Dashboard Development
-- Advanced SQL
-- Data Visualization
-- Python for Data Science
+**Tech:** Java • Swing • WindowBuilder
 
 ---
 
-# 📊 GitHub Stats
+### ☕ Java-Basics
+Collection of Java programs covering Core Java, OOP, Exception Handling, Collections and more.
+
+---
+
+### 📚 DSA_IN_JAVA
+Data Structures and Algorithms implementation in Java including Arrays, Linked Lists, Trees, Graphs, Searching and Sorting.
+
+---
+
+### 💻 LeetCode
+Daily coding practice to improve problem-solving and algorithmic thinking.
+
+---
+
+### 🚀 CodeEveryDay
+Repository containing Java programming practice from beginner to advanced level.
+
+---
+
+## 📚 Currently Learning
+
+- 🤖 Machine Learning
+- 📊 Power BI Dashboard Development
+- 🗄 Advanced SQL
+- 📈 Data Visualization
+- 🐍 Python for Data Science
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PriyaDash10&show_icons=true&theme=tokyonight" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=PriyaDash10&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://streak-stats.demolab.com?user=PriyaDash10&theme=tokyonight"/>
+
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriyaDash10&layout=compact&theme=tokyonight" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriyaDash10&layout=compact&theme=tokyonight"/>
+
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=PriyaDash10&theme=tokyonight" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=PriyaDash10&theme=tokyonight&no-frame=true&row=1"/>
+
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PriyaDash10&theme=algolia&margin-w=15" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10&theme=tokyo-night"/>
+
 </p>
 
 ---
 
-# 📈 Contribution Graph
+## 🤝 Connect With Me
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PriyaDash10&theme=tokyo-night" />
-</p>
-
----
-
-# 🌐 Connect With Me
-
-📧 **Email:** dash60988@gmail.com
-
-💼 **LinkedIn:** https://www.linkedin.com/in/priyadarshani-dash-413485331/
-
-🐙 **GitHub:** https://github.com/PriyaDash10
+- 📧 **Email:** dash60988@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/priyadarshani-dash-413485331/
+- 🐙 **GitHub:** https://github.com/PriyaDash10
 
 ---
 
 ## 💡 Quote
 
 > **"Turning data into insights, solving problems with code, and learning something new every day." 🚀**
+
+---
+
+<p align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+If you like my work, don't forget to ⭐ my repositories.
+
+</p>
