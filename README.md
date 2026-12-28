@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Priyadarshani Dash</h1>
 
 <h3 align="center">
-🚀 MCA Student | Aspiring Data Analyst | Java Developer | Machine Learning Enthusiast
+🚀 MCA Student | Associate Software Engineeer | Full stack Developer 
 </h3>
 
 <p align="center">
