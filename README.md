@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=25&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Aspiring+Data+Analyst;Java+Developer;Machine+Learning+Enthusiast;Power+BI+Learner;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=25&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Associate+Software+Engineer;Java+Developer;Machine+Learning+Enthusiast;Power+BI+Learner;Always+Learning+New+Technologies" />
 </p>
 
 ---
@@ -13,7 +13,7 @@
 ## 👩‍💻 About Me
 
 - 🎓 MCA Student
-- 📊 Aspiring Data Analyst
+- 📊 Associate software engineer
 - 💻 Java & Python Developer
 - 📈 Passionate about Power BI, SQL & Data Visualization
 - 🌱 Currently Learning Machine Learning & Advanced Data Analytics
@@ -32,8 +32,8 @@
 
 ### 📊 Data Analytics
 
-- Power BI
-- Excel
+- Node.js and Express.js
+- Angular
 - SQL
 - Pandas
 - NumPy
